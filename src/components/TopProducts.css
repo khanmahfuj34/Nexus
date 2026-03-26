@@ -1,0 +1,126 @@
+.top-products-card {
+  padding: var(--space-lg);
+  border-radius: var(--radius-lg);
+}
+
+.tp-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-lg);
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+}
+
+.tp-tabs {
+  display: flex;
+  gap: 2px;
+  background: rgba(255, 255, 255, 0.04);
+  padding: 3px;
+  border-radius: var(--radius-sm);
+}
+
+.tp-tab {
+  font-size: 0.7rem;
+  font-weight: 600;
+  padding: 5px 12px;
+  border-radius: 6px;
+  border: none;
+  background: transparent;
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  font-family: var(--font-family);
+}
+
+.tp-tab:hover {
+  color: var(--text-secondary);
+}
+
+.tp-tab.active {
+  background: rgba(139, 92, 246, 0.15);
+  color: var(--accent-violet-light);
+}
+
+.tp-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.tp-item {
+  display: flex;
+  gap: var(--space-md);
+  align-items: flex-start;
+  padding: 6px;
+  border-radius: var(--radius-sm);
+  transition: background var(--transition-fast);
+  cursor: default;
+}
+
+.tp-item:hover {
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.tp-rank {
+  width: 28px;
+  height: 28px;
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: white;
+  flex-shrink: 0;
+  margin-top: 2px;
+  transition: transform var(--transition-fast);
+}
+
+.tp-item:hover .tp-rank {
+  transform: scale(1.1);
+}
+
+.tp-details {
+  flex: 1;
+  min-width: 0;
+}
+
+.tp-name-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.tp-name {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.tp-revenue {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.tp-bar-track {
+  width: 100%;
+  height: 6px;
+  border-radius: var(--radius-full);
+  background: rgba(255, 255, 255, 0.04);
+  overflow: hidden;
+  margin-bottom: 4px;
+}
+
+.tp-bar-fill {
+  height: 100%;
+  border-radius: var(--radius-full);
+  transition: width 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.tp-sales {
+  font-size: 0.7rem;
+  color: var(--text-muted);
+}
